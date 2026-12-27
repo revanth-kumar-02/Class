@@ -54,3 +54,9 @@ app.*.map.json
 *.pdf
 *.csv
 *.sql
+
+# Web admin build & dependencies
+admin-web/node_modules/
+admin-web/dist/
+admin-web/.env
+admin-web/.env.local
