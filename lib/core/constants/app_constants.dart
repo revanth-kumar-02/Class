@@ -22,6 +22,7 @@ abstract final class AppConstants {
   static const String noteDetailsRoute = '/notes/details/:id';
   static const String uploadNotesRoute = '/notes/upload';
   static const String settingsRoute = '/settings';
+  static const String adminDashboardRoute = '/admin';
   static const String aboutClassRoute = '/about-class';
   static const String personalInfoRoute = '/profile/personal-information';
   static const String accountSecurityRoute = '/profile/account-security';

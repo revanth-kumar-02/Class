@@ -293,6 +293,15 @@ class ProfileScreen extends ConsumerWidget {
                       onTap: () =>
                           context.push(AppConstants.notificationPrefsRoute),
                     ),
+                    if (profile?.role == 'admin') ...[
+                      const Divider(height: 1, color: AppTheme.border),
+                      _ProfileActionTile(
+                        icon: Icons.admin_panel_settings_outlined,
+                        title: 'Admin Dashboard',
+                        onTap: () =>
+                            context.push(AppConstants.adminDashboardRoute),
+                      ),
+                    ],
                   ],
                 ),
               ),

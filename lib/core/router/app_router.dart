@@ -2,6 +2,7 @@ import 'package:acadex/core/config/supabase_config.dart';
 import 'package:acadex/core/constants/app_constants.dart';
 import 'package:acadex/core/widgets/app_shell.dart';
 import 'package:acadex/features/auth/viewmodel/auth_view_model.dart';
+import 'package:acadex/features/admin/view/admin_dashboard_screen.dart';
 import 'package:acadex/features/assignments/view/assignment_details_screen.dart';
 import 'package:acadex/features/assignments/view/assignments_screen.dart';
 import 'package:acadex/features/assignments/view/create_assignment_screen.dart';
@@ -200,6 +201,11 @@ final appRouterProvider = Provider<GoRouter>((ref) {
         path: AppConstants.settingsRoute,
         name: 'settings',
         builder: (context, state) => const SettingsScreen(),
+      ),
+      GoRoute(
+        path: AppConstants.adminDashboardRoute,
+        name: 'adminDashboard',
+        builder: (context, state) => const AdminDashboardScreen(),
       ),
       GoRoute(
         path: AppConstants.aboutClassRoute,

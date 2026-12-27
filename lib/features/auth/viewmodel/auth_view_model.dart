@@ -84,6 +84,11 @@ class AuthViewModel extends AsyncNotifier<StudentProfile?> {
     state = AsyncData(updated);
   }
 
+  Future<void> refreshProfile() async {
+    final refreshed = await ref.read(authRepositoryProvider).getCurrentProfile();
+    state = AsyncData(refreshed);
+  }
+
   Future<void> signOut() async {
     await ref.read(authRepositoryProvider).signOut();
     state = const AsyncData(null);
